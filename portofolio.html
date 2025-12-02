@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            margin-top: 0;
+        }
+        .skills, .experiences {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .skill, .experience {
+            flex: 1 1 200px;
+            padding: 10px;
+            background-color: #e9e9e9;
+            border-radius: 5px;
+            text-align: center;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: #fff;
+        }
+        @media (max-width: 768px) {
+            .skills, .experiences {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Portofolio Dewi Yulyani</h1>
+        <p>Halo, saya adalah Dewi Yulyani, seorang Mahasiswa di jurusan Teknik Informatika. Selamat datang di portofolio saya!</p>
+    </header>
+    
+    <div class="container">
+        <section id="about">
+            <h2>Tentang Saya</h2>
+            <p>Saya adalah seorang mahasiswa yang bersemangat dalam bidang Teknik Informatika. Dengan pengalaman di dunia akademik, saya telah terlibat dalam berbagai kegiatan kampus yang menarik. Saya suka belajar hal baru dan berkolaborasi dengan teman-teman.</p>
+        </section>
+        
+        <section id="skills">
+            <h2>Keterampilan</h2>
+            <div class="skills">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">React</div>
+                <div class="skill">Node.js</div>
+                <div class="skill">Python</div>
+            </div>
+        </section>
+        
+        <section id="experiences">
+            <h2>Pengalaman</h2>
+            <div class="experiences">
+                <div class="experience">
+                    <h3>Anggota Himpunan</h3>
+                    <p>Menjadi anggota himpunan menjabat sebagai marketing, bertanggung jawab dalam promosi kegiatan dan komunikasi dengan anggota serta pihak eksternal.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <h2>Kontak</h2>
+            <p>Email: <a href="mailto:dewiyulyani@gmail.com">dewiyulyani@gmail.com</a></p>
+            <p>GitHub: <a href="https://github.com/dewiyul1912" target="_blank">github.com/dewiyul1912</a></p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2023 Dewi Yulyani. Semua hak dilindungi.</p>
+    </footer>
+    
+    <script>
+        // JavaScript sederhana untuk interaktivitas
+        document.addEventListener('DOMContentLoaded', function() {
+            // Tambahkan efek hover pada pengalaman
+            const experiences = document.querySelectorAll('.experience');
+            experiences.forEach(experience => {
+                experience.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.05)';
+                    this.style.transition = 'transform 0.3s';
+                });
+                experience.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+            
+            // Alert sederhana saat klik pada link kontak
+            const contactLinks = document.querySelectorAll('#contact a');
+            contactLinks.forEach(link => {
+                link.addEventListener('click', function(event) {
+                    alert('Anda akan diarahkan ke ' + this.textContent);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
